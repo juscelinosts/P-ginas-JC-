@@ -1,0 +1,6 @@
+{
+  "name": "Fuga de Franskin",
+  "description": "Um jogo web retrô de 8 bits onde o herói Diparque precisa fugir do terrível vilão Franskin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
